@@ -39,7 +39,9 @@ chmod +x *.sh
 
 ![img](./img/3.png)
 
-Per comprovar el codi de retorn de qualsevol script, just després d'executar-lo fem:
+---
+
+> Per comprovar el codi de retorn de qualsevol script, just després d'executar-lo fem:
 
 ```bash
 echo $?
@@ -53,7 +55,7 @@ echo $?
 | `alta_massiva.sh` | `sudo ./alta_massiva.sh <fitxer>` | Sí |
 | `backup_servidor.sh` | `sudo ./backup_servidor.sh <origen> <destinacio>` | Sí, per copiar directoris del sistema |
 | `manteniment_sistema.sh` | `sudo ./manteniment_sistema.sh` | Sí |
-
+---
 ---
 
 ## Bloc 1: Scripts bàsics i control de flux
@@ -275,7 +277,7 @@ sudo cat /var/log/manteniment_sox.log
 
 Per executar l'script cada diumenge a les 02:00, editem el crontab de root:
 ```bash
-sudo crontab -e
+sudo crontab -e (escollim 1)
 ```
 
 I hi afegim la línia següent, canviant la ruta per la ubicació real de l'script:
@@ -291,3 +293,9 @@ sudo crontab -l
 ```
 
 ![img](./img/15.png)
+
+---
+
+## Conclusions
+
+Amb aquesta activitat he après a automatitzar tasques d'administració del servidor amb scripts en Bash. He vist la importància de validar sempre els arguments i els permisos abans de fer res, i de retornar codis de sortida diferents per a cada error, perquè així es pot saber què ha fallat amb `echo $?`. També he fet servir funcions i bucles per crear molts usuaris de cop, he generat còpies de seguretat amb la data al nom i he programat el manteniment del sistema amb cron, guardant-ho tot en un fitxer de log.
