@@ -5,25 +5,12 @@
 
 Aquesta activitat consisteix a crear diversos scripts en Bash per automatitzar tasques d'administració d'un servidor Linux: comprovació de permisos, càlcul d'espai, gestió d'usuaris, còpies de seguretat i manteniment del sistema.
 
----
-
-## Índex
-
-1. [Entorn de treball](#entorn-de-treball)
-2. [Estructura del repositori](#estructura-del-repositori)
-3. [Instruccions d'ús](#instruccions-dús)
-4. [Bloc 1: Scripts bàsics i control de flux](#bloc-1-scripts-bàsics-i-control-de-flux)
-5. [Bloc 2: Gestió d'usuaris i grups](#bloc-2-gestió-dusuaris-i-grups)
-6. [Bloc 3: Automatització d'accions i manteniment](#bloc-3-automatització-daccions-i-manteniment)
 
 ---
 
 ## Entorn de treball
 
-Com que no disposava del fitxer .OVA de l'activitat anterior, he instal·lat un servidor nou. Els scripts d'aquesta activitat no depenen de cap configuració prèvia.
-
-- **Sistema operatiu:** Ubuntu Server 26.04 LTS
-- **Xarxa:** un adaptador NAT (accés a Internet) i un adaptador només-amb-amfitrió (connexió amb l'amfitrió)
+- **Xarxa:** un adaptador NAT i un adaptador només-amb-amfitrió 
 
 ![img](./img/1.png)
 
@@ -35,25 +22,6 @@ sudo apt install git -y
 ```
 
 ![img](./img/2.png)
-
----
-
-## Estructura del repositori
-
-```
-.
-├── README.md
-└── scripts/
-    ├── check_root.sh
-    ├── check_space.sh
-    ├── crea_usuari.sh
-    ├── alta_massiva.sh
-    ├── usuaris.txt
-    ├── backup_servidor.sh
-    └── manteniment_sistema.sh
-```
-
-Tots els scripts inclouen la línia shebang `#!/bin/bash`, una capçalera amb la descripció, l'autor i la data, i fan servir variables en minúscula i `snake_case`.
 
 ---
 
