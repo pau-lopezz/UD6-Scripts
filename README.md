@@ -27,6 +27,8 @@ sudo apt install git -y
 
 ## Instruccions d'ús
 
+Abans de començar, cal dir que treballaré connectat al servidor per **SSH**, perquè així és més còmode copiar i enganxar les comandes. M'hi connecto des de l'amfitrió amb `ssh usuari@<ip-del-servidor>`, fent servir la IP de l'adaptador només-amb-amfitrió.
+
 Clonem el repositori al servidor i donem permisos d'execució als scripts:
 
 ```bash
